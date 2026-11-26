@@ -1,0 +1,29 @@
+table {
+    border-collapse: collapse;
+    border: 2px solid #333;
+    letter-spacing: 1px;
+}
+
+th,
+td {
+    padding: 8px 12px;
+    border: 1px solid #333;
+    text-align: center;
+    transition: background-color 1s;
+}
+
+thead tr,
+
+tfoot tr {
+    background-color: #333;
+    color: #fff;
+    font-weight: 700;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #ecf8f8;
+}
+
+td:hover {
+    background-color: #75757585;
+}
