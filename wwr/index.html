@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Our front page. Get a spectacular first impression of our company, High Side. Maybe even sign up for a rafting adventure of a life-time">
+    <meta name="author" content="Eugene Sean Chatayika">
+    <title>Home - High Side</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body id="index-body">
+    <header>
+        <img src="images/rafting-logo.webp" alt="company rafting logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="index-main">
+        <div class="hero index-hero">
+            <img src="images/index-hero.webp" alt="hero background">
+            <h1>Hold on tight</h1>
+
+        </div>
+        <form id="contact-form">
+            <div class="form-element">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Full Name" required>
+            </div>
+            <div class="form-element">
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" placeholder="something@xyz.com" required>
+            </div>
+            <div class="form-element" id="radio">
+                <p>Trip session</p>
+                <div>
+                    <input type="radio" id="morn" name="time">
+                    <label for="morn">Morning - 08:00 AM</label>
+                </div>
+                <div>
+                    <input type="radio" id="aft" name="time">
+                    <label for="aft">Afternoon - 01:00 PM</label>
+                </div>
+                <div>
+                    <input type="radio" id="full" name="time">
+                    <label for="full">Full Day</label>
+                </div>
+            </div>
+            <div class="form-element" id="verify">
+                <input type="checkbox" id="ver" name="ver" required>
+                <label for="ver">I can swim, understand river risks, and agree to follow guide instructions.</label>
+            </div>
+            <button type="submit">Sign up</button>
+        </form>
+        <a href="trips.html" id="action-call">Check out our trips</a>
+        <section class="adventure offers">
+            <h2>Featured Trips</h2>
+            <figure>
+                <img src="images/adventure-2.webp" alt="Ox-bow overture">
+                <figcaption>Ox-bow overture - 1 Day Trip</figcaption>
+            </figure>
+            <figure>
+                <img src="images/adventure-5.webp" alt="Granite gates">
+                <figcaption>Granite gates - 1 Day Trip</figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 🖊2026🖊High Side🖊Eugene Sean Chatayika</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com"><img src="images/facebook.png" alt="facebook" width="50"></a>
+            <a href="https://linkedin.com"><img src="images/linkedin.png" alt="linkedin" width="50"></a>
+            <a href="https://www.instagram.com"><img src="images/instagram.png" alt="instagram" width="50"></a>
+        </nav>
+    </footer>
+</body>
+
+</html>
